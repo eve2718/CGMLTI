@@ -4,13 +4,15 @@ function App() {
   return (
     <div className="layout">
 
-      {/* HEADER CON ONDA */}
-      <header className="header wave-bottom">
+      {/* ENCABEZADO CON CURVA ROSADA */}
+      <header className="header pink-wave">
         <div className="brand">
-          <div className="logo-blob">SENA</div>
+          <div className="logo-blob-pink">SENA</div>
           <div>
             <h1 className="title">Centro de Gestión de Mercados, Logística y Tecnología</h1>
-            <p className="subtitle">Formación profesional con impacto regional y empresarial.</p>
+            <p className="subtitle">
+              Innovación educativa con enfoque humano y compromiso social.
+            </p>
           </div>
         </div>
 
@@ -22,79 +24,95 @@ function App() {
         </nav>
       </header>
 
+      {/* CONTENIDO */}
       <main>
 
-        {/* HERO CON BLOB */}
-        <section id="inicio" className="hero">
+        {/* HERO BURBUJA ROSADA */}
+        <section id="inicio" className="hero bubble-bg">
           <div className="hero-text">
-            <h2>Impulsamos el talento para el futuro</h2>
+            <h2>Formación con impacto para el futuro</h2>
             <p>
-              Nuestro centro forma técnicos y tecnólogos expertos en áreas claves para el desarrollo 
-              del sector productivo colombiano. Con proyectos reales, infraestructura especializada y 
-              el acompañamiento de instructores expertos.
+              En nuestro centro formamos talento integral que fortalece la productividad y
+              competitividad del país. A través de proyectos reales, la ciencia, la
+              tecnología y la innovación se transforman en oportunidades laborales.
+            </p>
+            <p className="extra">
+              Trabajamos junto a sectores empresariales, impulsando experiencias que
+              permiten al aprendiz desarrollarse profesionalmente desde el primer día.
             </p>
             <div className="hero-buttons">
-              <a className="btn-green" href="#programas">Explorar programas</a>
-              <a className="btn-outline" href="#servicios">Servicios para empresas</a>
+              <a className="btn-pink" href="#programas">Ver programas</a>
+              <a className="btn-outline-pink" href="#servicios">Servicios empresariales</a>
             </div>
           </div>
-          <div className="hero-blob" aria-hidden="true"></div>
+          <div className="pink-bubble-shape" aria-hidden="true"></div>
         </section>
 
-        {/* PROGRAMAS CON ICONOS Y TEXTO EXTRA */}
-        <section id="programas" className="programs angled-section">
-          <h3>Programas destacados</h3>
+        {/* PROGRAMAS */}
+        <section id="programas" className="programs soft-curve">
+          <h3>Programas Destacados</h3>
           <p className="section-text">
-            Desarrollamos competencias técnicas actualizadas con las necesidades del mercado laboral. 
-            Nuestros programas priorizan el aprendizaje práctico, la innovación y el trabajo colaborativo.
+            Diseñados para responder a las necesidades reales del mercado. Nuestros egresados
+            adquieren competencias técnicas y humanas que los preparan para liderar procesos
+            estratégicos en empresas nacionales e internacionales.
           </p>
 
           <div className="program-grid">
-            <article className="program-card">
+            <article className="program-card rose-card">
               <span className="icon">📦</span>
               <h4>Logística y Distribución</h4>
-              <p>Capacitación para planear, organizar y controlar procesos logísticos de almacenamiento, transporte y distribución.</p>
+              <p>
+                Organización, planeación, transporte y gestión de inventarios orientada al
+                abastecimiento eficiente del sector productivo.
+              </p>
             </article>
 
-            <article className="program-card">
+            <article className="program-card rose-card">
               <span className="icon">📊</span>
               <h4>Gestión de Mercados</h4>
-              <p>Formación en análisis de mercado, estrategias comerciales, atención al cliente e investigación aplicada.</p>
+              <p>
+                Estrategias comerciales, análisis de consumidores y estudios de mercado para
+                posicionar marcas y fortalecer la competitividad.
+              </p>
             </article>
 
-            <article className="program-card">
+            <article className="program-card rose-card">
               <span className="icon">💻</span>
               <h4>Tecnología Aplicada</h4>
-              <p>Uso de herramientas digitales, automatización de procesos y aplicaciones orientadas a la competitividad empresarial.</p>
+              <p>
+                Automatización, software, herramientas digitales y computación aplicada a
+                procesos empresariales eficientes e innovadores.
+              </p>
             </article>
           </div>
         </section>
 
-        {/* SERVICIOS CON FONDO DIAGONAL */}
-        <section id="servicios" className="services diagonal-bg">
-          <h3>Servicios al Sector Productivo</h3>
+        {/* SERVICIOS */}
+        <section id="servicios" className="services diagonal-rose">
+          <h3>Servicios Empresariales</h3>
           <p>
-            Acompañamos a empresas con asesorías, prácticas y procesos de actualización laboral, contribuyendo a mejorar la productividad.
+            Trabajamos en articulación con empresas para actualizar y fortalecer el talento humano
+            en el país, mediante procesos formativos dinámicos y asesoría especializada.
           </p>
           <ul>
-            <li>Asesorías técnicas especializadas</li>
-            <li>Laboratorios y simuladores avanzados</li>
-            <li>Vinculación empresa–centro para prácticas</li>
-            <li>Capacitaciones cortas para empresas</li>
+            <li>Asesorías técnicas con instructores expertos</li>
+            <li>Laboratorios de simulación profesional</li>
+            <li>Vinculación para prácticas y contratación</li>
+            <li>Formación a la medida de la empresa</li>
           </ul>
         </section>
 
-        {/* CONTACTO CON CIRCULOS */}
-        <section id="contacto" className="contact circles-bg">
+        {/* CONTACTO CON CÍRCULOS ROSAS */}
+        <section id="contacto" className="contact circle-dots">
           <h3>Contacto</h3>
           <p>Dirección: Carrera X #Y - Ciudad — Colombia</p>
           <p>Teléfono: (000) 000-0000 • Correo: centro@example.com</p>
-          <p>Horario de atención: Lunes a Viernes de 8:00 a.m a 5:00 p.m</p>
+          <p>Horario: Lunes a Viernes de 8:00 a.m a 5:00 p.m</p>
         </section>
       </main>
 
-      {/* FOOTER CURVO */}
-      <footer className="footer curve-top">
+      {/* FOOTER */}
+      <footer className="footer pink-curve-top">
         <p>© {new Date().getFullYear()} SENA — Centro de Gestión de Mercados, Logística y Tecnología</p>
       </footer>
     </div>
